@@ -67,11 +67,6 @@
       "type": "memory"
     },
     {
-      "key": "{$2}{#31}󰩟 network  ",
-      "type": "localip",
-      "format": "{ipv4} ({ifname})"
-    },
-    {
       "format": "{#1}{#keys}╠{$1}╣",
       "type": "custom"
     },

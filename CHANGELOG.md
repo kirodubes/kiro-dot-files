@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026.11.29
+
+### What Changed
+- **fastfetch no longer shows the local IP address:** the `localip` ("network") module is gone from the default
+  config, so screenshots of a terminal don't show the machine's LAN address. Users can add it back in ATT's
+  Fastfetch page or the Fastfetch Tweak Tool.
+
+### Technical Details
+- Removed the 5-line `localip` block; the rest of the file is byte-identical (Nerd Font keys kept). Same change in
+  ATT's `data/fastfetch/config.jsonc`, which carries the same file.
+
+### Files Modified
+- `etc/skel/.config/fastfetch/config.jsonc`, `CHANGELOG.md`
+
 ## 2026.11.26
 
 ### What Changed
