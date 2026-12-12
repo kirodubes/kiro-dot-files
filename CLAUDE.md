@@ -27,7 +27,8 @@ The `up.sh` script commits all changes with message "update" and pushes to origi
 - `etc/sysctl.d/` — Kernel parameter tuning (BBR, ZRAM, BORE scheduler, I/O, security).
 - `etc/udev/rules.d/` — Device optimization rules; `67-laptop-optimization.rules` is intentionally disabled (desktop-only system).
 - `etc/systemd/` — system.conf.d, journald.conf.d, user.conf.d overrides.
-- `usr/share/plank/themes/` — 30+ Plank dock themes.
+- Plank dock themes moved to [kiro-plank-themes](https://github.com/kirodubes/kiro-plank-themes) on 2026-12-12
+  (a `depends` of this package). Never add Plank themes back here: pacman file conflict.
 
 The system-wide Kiro reference configs (pacman.conf, gpg.conf, nsswitch.conf, mirrorlist) and the `kiro-fix-*` toolchain that restores them now live in [kiro-system-files](https://github.com/kirodubes/kiro-system-files), not this repo.
 

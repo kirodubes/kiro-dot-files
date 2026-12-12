@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026.12.12
+
+### What Changed
+- **The 200 Plank dock themes moved to their own package, kiro-plank-themes**, reworked for plank-reloaded (the
+  maintained Plank fork). kiro-dot-files now depends on it, so an update installs it and every theme stays.
+
+### Technical Details
+- Removed `usr/share/plank/themes/`; recipe `depends` gains `kiro-plank-themes`. pacman moves the files to the new
+  package in the same transaction (the new kiro-dot-files no longer owns them). kiro-plank-themes must be built and
+  published before this package.
+
+### Files Modified
+- `usr/share/plank/themes/` (removed), CLAUDE.md, CHANGELOG.md
+- `KIRO-PKG-BUILD-APPS/kiro-dot-files/PKGBUILD` (depends)
+
 ## 2026.11.29
 
 ### What Changed
