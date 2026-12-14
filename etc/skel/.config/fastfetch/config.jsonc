@@ -3,7 +3,7 @@
   "logo": {
     "type": "file",
     "padding": {
-      "top": 4,
+      "top": 3,
       "right": 2
     },
     "source": "~/.config/fastfetch/kiro-small.txt"
