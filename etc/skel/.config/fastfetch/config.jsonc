@@ -3,7 +3,7 @@
   "logo": {
     "type": "file",
     "padding": {
-      "top": 3,
+      "top": 2,
       "right": 2
     },
     "source": "~/.config/fastfetch/kiro-small.txt"
@@ -12,72 +12,60 @@
     "separator": ">  ",
     "color": {
       "separator": "red"
-    },
-    "constants": [
-      "═══════════════════════════════════════════════════════════════════════════",
-      "║\u001b[75C║\u001b[75D"
-    ]
+    }
   },
   "modules": [
     {
-      "format": "{#1}{#keys}╔{$1}╗\u001b[76D {user-name-colored}{at-symbol-colored}{host-name-colored} 💻 ",
+      "format": "{user-name-colored}{at-symbol-colored}{host-name-colored} 💻 ",
       "type": "title"
     },
     {
-      "key": "{$2}{#31} kernel   ",
+      "key": "{#31} kernel   ",
       "type": "kernel"
     },
     {
-      "key": "{$2}{#32}󰅐 uptime   ",
+      "key": "{#32}󰅐 uptime   ",
       "type": "uptime"
     },
     {
-      "key": "{$2}{#33}{icon} distro   ",
+      "key": "{#33}{icon} distro   ",
       "type": "os"
     },
     {
-      "key": "{$2}{#34}󰇄 desktop  ",
+      "key": "{#34}󰇄 desktop  ",
       "type": "de"
     },
     {
-      "key": "{$2}{#35} term     ",
+      "key": "{#35} term     ",
       "type": "terminal"
     },
     {
-      "key": "{$2}{#36} shell    ",
+      "key": "{#36} shell    ",
       "type": "shell"
     },
     {
-      "key": "{$2}{#35}󰍛 cpu      ",
+      "key": "{#35}󰍛 cpu      ",
       "type": "cpu",
       "showPeCoreCount": true,
       "temp": true
     },
     {
-      "key": "{$2}{#34}󰍛 gpu      ",
+      "key": "{#34}󰍛 gpu      ",
       "type": "gpu"
     },
     {
-      "key": "{$2}{#33}󰉉 disk     ",
+      "key": "{#33}󰉉 disk     ",
       "type": "disk",
       "folders": "/"
     },
     {
-      "key": "{$2}{#32} memory   ",
+      "key": "{#32} memory   ",
       "type": "memory"
     },
     {
-      "format": "{#1}{#keys}╠{$1}╣",
-      "type": "custom"
-    },
-    {
-      "key": "{$2}{#39} colors   ",
+      "key": "{#39} colors   ",
       "type": "colors",
       "symbol": "circle"
-    },
-    {
-      "format": "{#1}{#keys}╚{$1}╝",
-      "type": "custom"
     }
   ]
 }

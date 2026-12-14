@@ -5,9 +5,13 @@
 ### What Changed
 - **New default fastfetch logo for new users:** a small 7-line Kiro K drawn with slashes, in Kiro blue with the
   green wedge. The old picture (`kiro-color-24.txt`) still ships next to it.
-- The logo starts 3 lines down (`logo.padding.top` 3, was 1), so it sits in the middle next to the info box.
+- **No box frame any more:** the info lines stand on their own, so the whole output fits in a half-screen
+  terminal (the 75-column frame needed about 91 columns and wrapped). The logo starts 2 lines down
+  (`logo.padding.top` 2, was 1), and colors follows memory directly.
 
 ### Technical Details
+- Frame removed from `config.jsonc`: the two `display.constants` border strings, the `{$2}` prefix on every key,
+  the `╔╗` title format with its `\u001b[76D` cursor jump, the `╠╣` divider and the `╚╝` closing line.
 - `etc/skel/.config/fastfetch/kiro-small.txt` (new) carries its colours as 24-bit escapes; `config.jsonc`
   `logo.source` points to it. Existing users keep their own config.
 
