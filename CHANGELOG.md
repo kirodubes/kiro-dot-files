@@ -5,6 +5,7 @@
 ### What Changed
 - **New default fastfetch logo for new users:** a small 7-line Kiro K drawn with slashes, in Kiro blue with the
   green wedge. The old picture (`kiro-color-24.txt`) still ships next to it.
+- The logo starts 4 lines down (`logo.padding.top` 4, was 1), so it sits in the middle next to the info box.
 
 ### Technical Details
 - `etc/skel/.config/fastfetch/kiro-small.txt` (new) carries its colours as 24-bit escapes; `config.jsonc`
