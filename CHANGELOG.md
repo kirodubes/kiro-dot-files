@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026.12.19
+
+### What Changed
+
+- **fastfetch now names the window manager:** the default config shows a `wm` line under `desktop`. On awesome,
+  i3, bspwm, qtile, chadwm and the other window-manager editions the `desktop` line stayed empty (fastfetch counts
+  them as window managers, not desktops), so `ff` named no desktop at all. Desktop editions show both lines.
+
+### Technical Details
+
+- Added a `wm` module block (key `wm`, same colour as `desktop`) right after the `de` block. Checked on the
+  kirotux-awesome VM: `wm > awesome (X11)`; the `de` module prints nothing there.
+
+### Files Modified
+
+- `etc/skel/.config/fastfetch/config.jsonc`
+
 ## 2026.12.14
 
 ### What Changed
